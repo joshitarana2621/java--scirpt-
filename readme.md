@@ -89,7 +89,7 @@ For each topic, I try to:
 - [x] JavaScript Basics
 - [x] Variables & Data Types
 - [x] Operators
-- [ ] Control Flow
+- [x] Control Flow
 - [ ] Loops
 - [ ] Functions
 - [ ] Arrays
